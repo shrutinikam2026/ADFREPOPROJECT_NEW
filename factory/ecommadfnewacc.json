@@ -1,0 +1,15 @@
+{
+	"name": "ecommadfnewacc",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b8eb9bb5-5072-4df2-b88c-f30d3fb4cd51",
+		"tenantId": "1e53f84d-3276-4c31-a4cd-e58cd6503612"
+	}
+}
